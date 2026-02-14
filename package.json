@@ -5,6 +5,9 @@
   "type": "module",
   "main": "./src/MarkdownTextSplitter.js",
   "module": "./src/MarkdownTextSplitter.js",
+  "publishConfig": {
+    "access": "public"
+  },
   "exports": {
     ".": {
       "import": "./src/MarkdownTextSplitter.js",
@@ -14,8 +17,7 @@
   "browser": "./src/MarkdownTextSplitter.js",
   "types": "./src/MarkdownTextSplitter.d.ts",
   "files": [
-    "src/MarkdownTextSplitter.js",
-    "src/MarkdownTextSplitter.d.ts",
+    "src/**",
     "README.md",
     "LICENSE"
   ],
@@ -65,12 +67,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "https://github.com/EmranAhmed/storepress-llm-md-text-splitter.git"
   },
   "bugs": {
-    "url": ""
+    "url": "https://github.com/EmranAhmed/storepress-llm-md-text-splitter/issues"
   },
-  "homepage": "",
+  "homepage": "https://emranahmed.github.io/storepress-llm-md-text-splitter/",
   "sideEffects": false,
   "dependencies": {},
   "devDependencies": {}
