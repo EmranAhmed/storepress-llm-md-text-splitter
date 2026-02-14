@@ -1,0 +1,77 @@
+{
+  "name": "@storepress/llm-md-text-splitter",
+  "version": "0.0.1",
+  "description": "High-performance streaming Markdown text splitter for LLM pipelines and RAG systems. Zero sequence loss for code blocks, tables, links, and videos. 5 built-in strategies + custom. Zero dependencies.",
+  "type": "module",
+  "main": "./src/MarkdownTextSplitter.js",
+  "module": "./src/MarkdownTextSplitter.js",
+  "exports": {
+    ".": {
+      "import": "./src/MarkdownTextSplitter.js",
+      "default": "./src/MarkdownTextSplitter.js"
+    }
+  },
+  "browser": "./src/MarkdownTextSplitter.js",
+  "types": "./src/MarkdownTextSplitter.d.ts",
+  "files": [
+    "src/MarkdownTextSplitter.js",
+    "src/MarkdownTextSplitter.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/test.mjs",
+    "test:watch": "node --test --watch test/test.mjs",
+    "demo": "npx serve .",
+    "lint": "eslint src/",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "markdown",
+    "text-splitter",
+    "llm",
+    "rag",
+    "chunking",
+    "streaming",
+    "zero-loss",
+    "code-blocks",
+    "semantic",
+    "tokenizer",
+    "langchain",
+    "vector-database",
+    "embeddings",
+    "ai",
+    "openai",
+    "anthropic",
+    "gpt",
+    "claude",
+    "pinecone",
+    "weaviate",
+    "chromadb",
+    "text-processing",
+    "document-processing",
+    "markdown-parser",
+    "context-window",
+    "chunk",
+    "splitter",
+    "delimiter",
+    "word-limit",
+    "char-limit",
+    "token-limit",
+    "browser",
+    "esm"
+  ],
+  "author": "StorePress",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "bugs": {
+    "url": ""
+  },
+  "homepage": "",
+  "sideEffects": false,
+  "dependencies": {},
+  "devDependencies": {}
+}
