@@ -31,11 +31,7 @@ jobs:
     steps:
       - name: "Checkout"
         uses: actions/checkout@v4
-
-      - name: "Upload Page Contents"
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: '.'
+        
       - name: "Deploy to GitHub Pages"
         id: deployment
         uses: actions/deploy-pages@v4
